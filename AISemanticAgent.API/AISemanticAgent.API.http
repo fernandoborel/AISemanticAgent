@@ -1,0 +1,6 @@
+@AISemanticAgent.API_HostAddress = http://localhost:5081
+
+GET {{AISemanticAgent.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
